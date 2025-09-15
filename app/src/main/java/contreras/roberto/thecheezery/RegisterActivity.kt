@@ -19,5 +19,12 @@ class RegisterActivity : AppCompatActivity() {
             insets
         }
 
+        val button: Button = findViewById(R.id.sign_in)
+
+        button.setOnClickListener {
+            val intent: Intent = Intent(this, MenuActivity::class.java)
+            startActivity(intent)
+        }
+
     }
 }
