@@ -24,5 +24,24 @@ class MenuActivity : AppCompatActivity() {
         var btnSweets: Button = findViewById(R.id.sweets) as Button
         var btnSalties: Button = findViewById(R.id.salties) as Button
 
+        btnCold.setOnClickListener {
+            var intent: Intent = Intent(this, ProductosColdActivity::class.java)
+            startActivity(intent)
+        }
+
+        btnHot.setOnClickListener {
+            var intent: Intent = Intent(this, ProductosHotActivity::class.java)
+            startActivity(intent)
+        }
+
+        btnSweets.setOnClickListener {
+            var intent: Intent = Intent(this, ProductosSweetsActivity::class.java)
+            startActivity(intent)
+        }
+
+        btnSalties.setOnClickListener {
+            var intent: Intent = Intent(this, ProductosSaltiesActivity::class.java)
+            startActivity(intent)
+        }
     }
 }
